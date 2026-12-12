@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session 35 Part 2 – API with XMLHttpRequest</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container py-5">
+    <h1>Photos from an API</h1>
+    <p class="text-muted">API = Application Programming Interface · data from <code>https://jsonplaceholder.typicode.com/photos</code></p>
+    <button class="btn btn-primary" onclick="getApi()">Click</button>
+    <span id="status" class="ms-3 text-muted"></span>
+    <div id="photos" class="row g-3 mt-3"></div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
